@@ -17,7 +17,7 @@ func _enable_plugin() -> void:
 		return
 	add_autoload_singleton("GadoNetBridge", ResourceUID.ensure_path("uid://o1q8hmxre7p8"))
 	add_autoload_singleton("GadoNet", ResourceUID.ensure_path("uid://dqyvr7i6jdcec"))
-	
+
 
 func _disable_plugin() -> void:
 	remove_autoload_singleton("GadoNetBridge")

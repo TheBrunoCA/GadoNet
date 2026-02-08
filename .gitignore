@@ -31,3 +31,4 @@ builds/
 *.csproj
 *.sln
 *.db
+*.zip
