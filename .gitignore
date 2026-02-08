@@ -20,3 +20,14 @@ mono_crash.*.json
 # other
 build/
 builds/
+
+/addons/*
+!/addons/gado_net/
+
+/assets/
+
+/tests/
+
+*.csproj
+*.sln
+*.db
