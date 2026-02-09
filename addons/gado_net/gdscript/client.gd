@@ -14,7 +14,7 @@ func _init(provider_name: String, connection_string: String) -> void:
 	_connection_string = connection_string
 
 
-@abstract func _get_csharp_factory_scripts() -> CSharpScript
+@abstract func _get_csharp_factory_script() -> CSharpScript
 
 
 ## Returns true if the transaction exists.
@@ -85,5 +85,5 @@ func scalar_async(sql: String, parameters: Dictionary = {} , tx_id: String = "")
 
 
 func _register_factory() -> bool:
-	var factory := _get_csharp_factory_scripts().new()
+	var factory := _get_csharp_factory_script().new()
 	return GadoNetBridge.RegisterProvider(factory)

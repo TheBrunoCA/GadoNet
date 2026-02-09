@@ -6,7 +6,7 @@ const NO_CSPROJ_ERROR_TEXT := \
 1 - You must use the .NET version of the engine.
 2 - You must create the solution first.
 	Project > Tools > C# > Create C# Solution.
-3 - You must have a .csproj file in the project's root. If you did the things above, you should have one.
+3 - You must build the solution using the hammer icon besides the play icon.
 4 - After everything above is done, disable the plugin and enable it again.
 """
 
